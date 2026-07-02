@@ -19,7 +19,7 @@ export function ResumePage() {
           className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-12"
         >
           <div>
-            <p className="text-xs font-mono text-primary mb-2">// resume</p>
+            <p className="text-xs font-mono text-primary mb-2">{"// resume"}</p>
             <h1 className="text-4xl font-bold">Kundhan Tanneru</h1>
             <p className="text-muted-foreground">Senior Data Science Engineer</p>
           </div>

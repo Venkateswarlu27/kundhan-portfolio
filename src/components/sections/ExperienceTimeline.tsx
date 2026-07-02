@@ -24,7 +24,7 @@ export function ExperienceTimeline() {
           className="flex items-end justify-between mb-12"
         >
           <div>
-            <p className="text-xs font-mono text-primary mb-2">// career</p>
+            <p className="text-xs font-mono text-primary mb-2">{"// career"}</p>
             <h2 className="text-3xl sm:text-4xl font-bold">Experience</h2>
             <p className="text-muted-foreground mt-2">
               5 years across 3 companies — from foundation GCP work to multi-tenant

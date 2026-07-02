@@ -20,7 +20,7 @@ export function FeaturedProjects() {
           className="flex items-end justify-between mb-12"
         >
           <div>
-            <p className="text-xs font-mono text-primary mb-2">// selected work</p>
+            <p className="text-xs font-mono text-primary mb-2">{"// selected work"}</p>
             <h2 className="text-3xl sm:text-4xl font-bold">Featured Projects</h2>
             <p className="text-muted-foreground mt-2 max-w-xl">
               Production systems handling millions of events daily — from airline

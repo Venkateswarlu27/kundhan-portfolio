@@ -22,7 +22,7 @@ export function ExperiencePage() {
           animate={{ opacity: 1, y: 0 }}
           className="mb-16"
         >
-          <p className="text-xs font-mono text-primary mb-2">// career history</p>
+          <p className="text-xs font-mono text-primary mb-2">{"// career history"}</p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Experience</h1>
           <p className="text-muted-foreground max-w-xl leading-relaxed">
             5 years of progressive data engineering — from building foundational GCP

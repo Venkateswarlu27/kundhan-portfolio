@@ -26,7 +26,7 @@ export function ContactPageContent() {
           animate={{ opacity: 1, y: 0 }}
           className="mb-16"
         >
-          <p className="text-xs font-mono text-primary mb-2">// say hello</p>
+          <p className="text-xs font-mono text-primary mb-2">{"// say hello"}</p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Get in Touch</h1>
           <p className="text-muted-foreground max-w-xl leading-relaxed">
             I&apos;m open to senior Data Engineering, AI/ML Engineering, and Staff Engineer roles

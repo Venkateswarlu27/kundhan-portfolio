@@ -48,7 +48,7 @@ export function ContactCTA() {
           </div>
 
           <div className="relative">
-            <p className="text-xs font-mono text-primary mb-4">// let&apos;s talk</p>
+            <p className="text-xs font-mono text-primary mb-4">{"// let's talk"}</p>
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
               Building something ambitious?
             </h2>

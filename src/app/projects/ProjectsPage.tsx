@@ -32,7 +32,7 @@ export function ProjectsPage() {
           animate={{ opacity: 1, y: 0 }}
           className="mb-16"
         >
-          <p className="text-xs font-mono text-primary mb-2">// case studies</p>
+          <p className="text-xs font-mono text-primary mb-2">{"// case studies"}</p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Projects</h1>
           <p className="text-muted-foreground max-w-xl leading-relaxed">
             Each project below is a production system — real scale, real problems, real

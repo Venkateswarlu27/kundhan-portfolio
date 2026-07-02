@@ -43,7 +43,7 @@ export function SkillsPage() {
           animate={{ opacity: 1, y: 0 }}
           className="mb-12"
         >
-          <p className="text-xs font-mono text-primary mb-2">// technology</p>
+          <p className="text-xs font-mono text-primary mb-2">{"// technology"}</p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Skills</h1>
           <p className="text-muted-foreground max-w-xl leading-relaxed">
             5 years of hands-on production experience across the modern data

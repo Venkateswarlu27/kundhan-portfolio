@@ -47,7 +47,7 @@ export function AboutContent() {
           animate={{ opacity: 1, y: 0 }}
           className="mb-16"
         >
-          <p className="text-xs font-mono text-primary mb-2">// about me</p>
+          <p className="text-xs font-mono text-primary mb-2">{"// about me"}</p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">
             Who I Am
           </h1>
